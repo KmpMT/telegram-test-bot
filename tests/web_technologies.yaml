@@ -1,0 +1,228 @@
+test_name: "Веб-технології (HTML/CSS/JS)"
+time_limit: 900
+
+questions:
+  - id: 1
+    question: "Що означає абревіатура HTML?"
+    options:
+      - "Hyper Transfer Markup Language"
+      - "HyperText Markup Language"
+      - "High Text Machine Language"
+      - "Hyperlink and Text Markup Language"
+    answer: 2
+
+  - id: 2
+    question: "Яка CSS-властивість змінює колір тексту?"
+    options:
+      - "font-color"
+      - "text-color"
+      - "color"
+      - "foreground"
+    answer: 3
+
+  - id: 3
+    question: "Який тег використовується для вставки зображення в HTML?"
+    options:
+      - "<picture>"
+      - "<img>"
+      - "<image>"
+      - "<src>"
+    answer: 2
+
+  - id: 4
+    question: "Що таке CSS Flexbox?"
+    options:
+      - "Метод для анімації елементів"
+      - "Одновимірна модель розкладки для вирівнювання елементів"
+      - "Система для роботи з базами даних"
+      - "Бібліотека для адаптивного дизайну"
+    answer: 2
+
+  - id: 5
+    question: "Яке ключове слово у JavaScript оголошує змінну, яка не може бути перепризначена?"
+    options:
+      - "var"
+      - "let"
+      - "const"
+      - "static"
+    answer: 3
+
+  - id: 6
+    question: "Що таке DOM у контексті веб-розробки?"
+    options:
+      - "Document Object Model — деревоподібне представлення HTML-документа"
+      - "Data Output Module"
+      - "Dynamic Object Mechanism"
+      - "Design Object Mapping"
+    answer: 1
+
+  - id: 7
+    question: "Який HTTP-метод використовується для отримання ресурсу?"
+    options:
+      - "POST"
+      - "PUT"
+      - "GET"
+      - "FETCH"
+    answer: 3
+
+  - id: 8
+    question: "Яка CSS-властивість задає відступ ВСЕРЕДИНІ елемента?"
+    options:
+      - "margin"
+      - "padding"
+      - "border"
+      - "spacing"
+    answer: 2
+
+  - id: 9
+    question: "Що виведе console.log(typeof null) у JavaScript?"
+    options:
+      - "'null'"
+      - "'undefined'"
+      - "'object'"
+      - "'boolean'"
+    answer: 3
+
+  - id: 10
+    question: "Який тег HTML5 використовується для смислового виділення навігаційного блоку?"
+    options:
+      - "<menu>"
+      - "<navbar>"
+      - "<nav>"
+      - "<navigation>"
+    answer: 3
+
+  - id: 11
+    question: "Що таке CSS Grid?"
+    options:
+      - "Двовимірна система розкладки на основі рядків і стовпців"
+      - "Таблиця стилів для таблиць"
+      - "Система координат для SVG"
+      - "Плагін для Bootstrap"
+    answer: 1
+
+  - id: 12
+    question: "Яке значення атрибута type робить поле введення паролем?"
+    options:
+      - "type='hidden'"
+      - "type='secret'"
+      - "type='password'"
+      - "type='secure'"
+    answer: 3
+
+  - id: 13
+    question: "Що таке HTTPS?"
+    options:
+      - "Розширення HTML для стилів"
+      - "Захищений варіант HTTP з шифруванням TLS/SSL"
+      - "Метод передачі файлів"
+      - "Протокол для WebSocket"
+    answer: 2
+
+  - id: 14
+    question: "Яка функція JavaScript використовується для відкладеного виклику функції?"
+    options:
+      - "delay()"
+      - "sleep()"
+      - "setTimeout()"
+      - "wait()"
+    answer: 3
+
+  - id: 15
+    question: "Що таке медіазапити (media queries) у CSS?"
+    options:
+      - "Запити до API для отримання медіафайлів"
+      - "Умови для застосування стилів залежно від параметрів пристрою"
+      - "JavaScript-метод для роботи з DOM"
+      - "HTML-теги для вставки відео"
+    answer: 2
+
+  - id: 16
+    question: "Яка CSS-властивість приховує елемент, але залишає місце в документі?"
+    options:
+      - "display: none"
+      - "opacity: 0"
+      - "visibility: hidden"
+      - "hidden: true"
+    answer: 3
+
+  - id: 17
+    question: "Що таке JSON?"
+    options:
+      - "Мова розмітки, похідна від XML"
+      - "Текстовий формат обміну даними на основі синтаксису JavaScript-об'єктів"
+      - "Компілятор JavaScript"
+      - "База даних типу ключ–значення"
+    answer: 2
+
+  - id: 18
+    question: "Яка властивість CSS встановлює шрифт?"
+    options:
+      - "text-style"
+      - "font-family"
+      - "typeface"
+      - "font-type"
+    answer: 2
+
+  - id: 19
+    question: "Що таке localStorage у браузері?"
+    options:
+      - "Тимчасове сховище на стороні сервера"
+      - "API для зберігання даних у браузері без терміну придатності"
+      - "Кеш HTTP-запитів"
+      - "IndexedDB-сховище для бінарних даних"
+    answer: 2
+
+  - id: 20
+    question: "Яка різниця між == і === в JavaScript?"
+    options:
+      - "Обидва однакові"
+      - "== порівнює значення без перевірки типу, === — з перевіркою типу"
+      - "=== використовується тільки для рядків"
+      - "== суворіший, ніж ==="
+    answer: 2
+
+  - id: 21
+    question: "Що таке семантичний HTML?"
+    options:
+      - "HTML з вбудованими стилями"
+      - "Використання тегів, що несуть смислове навантаження (<article>, <section> тощо)"
+      - "HTML без зображень"
+      - "Мінімізований HTML"
+    answer: 2
+
+  - id: 22
+    question: "Який CSS-селектор вибирає елемент з класом 'active'?"
+    options:
+      - "#active"
+      - ".active"
+      - "*active"
+      - "~active"
+    answer: 2
+
+  - id: 23
+    question: "Що повертає document.querySelector('.btn')?"
+    options:
+      - "Масив усіх елементів з класом btn"
+      - "Перший елемент, що відповідає CSS-селектору .btn"
+      - "NodeList усіх елементів"
+      - "HTMLCollection"
+    answer: 2
+
+  - id: 24
+    question: "Яке значення за замовчуванням має CSS-властивість position?"
+    options:
+      - "relative"
+      - "absolute"
+      - "static"
+      - "fixed"
+    answer: 3
+
+  - id: 25
+    question: "Що таке REST API?"
+    options:
+      - "Архітектурний стиль для створення веб-сервісів з використанням HTTP"
+      - "Протокол шифрування для HTTPS"
+      - "Фреймворк JavaScript для серверного рендерингу"
+      - "Метод стиснення зображень"
+    answer: 1
